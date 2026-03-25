@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Ignite Bharat | Founder Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="nav-wrapper">
+        <div class="logo-area">
+            <img id="icon" src="img/icon2.jpg" alt="Ignite Bharat Logo">
+        </div>
+
+        <div class="nav-center">
+            <a href="index.html" class="nav-link active">Dashboard</a>
+            <div id="clock">00:00:00 pm</div>
+        </div>
+
+        <div class="nav-right">
+            <a href="#" class="nav-link">Logout</a>
+        </div>
+    </div>
+
+    <div class="scrolling-bar">
+        <div class="scrolling-text">
+            <span>WE BUILD MINDS. WE BUILD DISCIPLINE. WE BUILD WEALTH. 🔥 YOUTH REVOLUTION STARTS HERE. &nbsp;&nbsp;&nbsp;</span>
+            <span>WE BUILD MINDS. WE BUILD DISCIPLINE. WE BUILD WEALTH. 🔥 YOUTH REVOLUTION STARTS HERE. &nbsp;&nbsp;&nbsp;</span>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="stats-row">
+            <div class="stats-banner">
+                <p>Leaders Empowered: <span id="leader-count">1</span></p>
+            </div>
+            <div class="progress-box">
+                <div class="progress-container">
+                    <div id="progress-bar"></div>
+                </div>
+                
+            </div>
+        </div>
+
+        <h2 class="section-title">Leadership Team</h2>
+        <div id="employee-list">
+            <div class="employee-card">
+                <img class="user-img" src="img/Vishwajith Gowda.jpg" alt="CEO">
+                <div class="details">
+                    <span class="name">Vishwajith Gowda</span><br>
+                    <span class="title">Founder & CEO</span><br>
+                    <span class="company">Ignite Bharat</span><br>
+                    <span class="email">vgowda@ignitebharat.com</span>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-title">Our Mission</h2>
+        <div class="mission-card">
+            <h3>Youth Revolution</h3>
+            <p>"Empowering India's youth through entrepreneurship and discipline."</p>
+            <button class="mission-btn">Join Mission</button>
+        </div>
+    </div>
+
+    <button class="add-btn" onclick="showModal()">Add Leader</button>
+
+    <div id="modal" class="modal-overlay">
+        <div class="modal-content">
+            <h3>Register New Leader</h3>
+            <input type="text" id="firstName" placeholder="First Name">
+            <input type="text" id="lastName" placeholder="Last Name">
+            <div class="modal-buttons">
+                <button onclick="addLeader()" class="confirm-btn">Confirm</button>
+                <button onclick="hideModal()" class="cancel-btn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Ignite Bharat Dashboard | Engineered by Akshija
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
